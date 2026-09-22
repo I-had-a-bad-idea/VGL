@@ -1,5 +1,6 @@
 # VGL
-A vulkan graphics library (may be extended with compute in the future)
+A vulkan graphics library (may be extended with compute in the future)    
+If you want to make something with voxels, have a look at [VoxelVGL](https://github.com/I-had-a-bad-idea/VoxelVGL).
 
 ## Overview
 - [VGL](#vgl)
